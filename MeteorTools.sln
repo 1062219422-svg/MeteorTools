@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34622.214
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MeteorTools", "MeteorTools\MeteorTools.csproj", "{7D623561-5D52-4DE4-B6DD-1F87A439E9F7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MetTools配套调试", "MetTools配套调试\MetTools配套调试.csproj", "{D0849485-F64A-485A-AAA3-60D07584BA01}"
+	ProjectSection(ProjectDependencies) = postProject
+		{7D623561-5D52-4DE4-B6DD-1F87A439E9F7} = {7D623561-5D52-4DE4-B6DD-1F87A439E9F7}
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7D623561-5D52-4DE4-B6DD-1F87A439E9F7}.Debug|Any CPU.ActiveCfg = Release|Any CPU
+		{7D623561-5D52-4DE4-B6DD-1F87A439E9F7}.Debug|Any CPU.Build.0 = Release|Any CPU
+		{7D623561-5D52-4DE4-B6DD-1F87A439E9F7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7D623561-5D52-4DE4-B6DD-1F87A439E9F7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D0849485-F64A-485A-AAA3-60D07584BA01}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D0849485-F64A-485A-AAA3-60D07584BA01}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D0849485-F64A-485A-AAA3-60D07584BA01}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D0849485-F64A-485A-AAA3-60D07584BA01}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5B474F8A-54AA-4AD7-AAA2-1609EE200232}
+	EndGlobalSection
+EndGlobal
